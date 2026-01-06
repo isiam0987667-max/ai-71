@@ -1,0 +1,17 @@
+﻿{
+  "name": "render-video-link-adder",
+  "version": "1.0.0",
+  "description": "Ready to use GitHub video link adder for Render",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-fetch": "^3.3.2"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}
